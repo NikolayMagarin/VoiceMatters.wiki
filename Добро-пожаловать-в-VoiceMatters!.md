@@ -23,8 +23,8 @@
 - Отслеживание статуса и обсуждение
 
 ## 🚀 Быстрый старт
-1. [Зарегистрируйтесь] (https://github.com/NikolayMagarin/VoiceMatters)
-2. [Создайте петицию] (https://github.com/NikolayMagarin/VoiceMatters)
-3. [Опубликуйте новость] (https://github.com/NikolayMagarin/VoiceMatters)
+1. [Зарегистрируйтесь](https://github.com/NikolayMagarin/VoiceMatters)
+2. [Создайте петицию](https://github.com/NikolayMagarin/VoiceMatters)
+3. [Опубликуйте новость](https://github.com/NikolayMagarin/VoiceMatters)
 
 > ℹ️ Все страницы доступны из навигационного меню слева
