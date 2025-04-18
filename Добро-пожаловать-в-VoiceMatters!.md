@@ -17,14 +17,14 @@
 - Поиск по тематическим меткам
 - Управление тегами
 
-### ✍️ [Работа с петициями](/https://github.com/NikolayMagarin/VoiceMatters/wiki/Петиции)
+### ✍️ [Работа с петициями](https://github.com/NikolayMagarin/VoiceMatters/wiki/Петиции)
 - Создание новых петиций
 - Подписание существующих инициатив
 - Отслеживание статуса и обсуждение
 
 ## 🚀 Быстрый старт
-1. [Зарегистрируйтесь]
-2. [Создайте петицию]
-3. [Опубликуйте новость]
+1. [Зарегистрируйтесь] (https://github.com/NikolayMagarin/VoiceMatters)
+2. [Создайте петицию] (https://github.com/NikolayMagarin/VoiceMatters)
+3. [Опубликуйте новость] (https://github.com/NikolayMagarin/VoiceMatters)
 
 > ℹ️ Все страницы доступны из навигационного меню слева
